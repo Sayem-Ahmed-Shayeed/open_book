@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787259272600",
+    "project_id": "open-book-57bef",
+    "storage_bucket": "open-book-57bef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787259272600:android:9e6f053587e658c15b4fed",
+        "android_client_info": {
+          "package_name": "com.example.open_book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-9pNd5Rgpgpl068SqlZ7b3qvWMSMDNVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
